@@ -5,8 +5,20 @@ fish_add_path "/usr/bin"
 
 # Inicializar Starship Prompt nativo
 if command -v starship > /dev/null
+# Capitalizar solo la inicial del usuario para Starship (ej: inhumano -> Inhumano)
+set -gx STARSHIP_USER_CAP (string upper (string sub -l 1 $USER))(string sub -s 2 $USER)
     starship init fish | source
 end
+
+#set fish_greeting
+
+## Añadir binarios compartidos del sistema
+#fish_add_path "/usr/bin"
+
+## Inicializar Starship Prompt nativo
+#if command -v starship > /dev/null
+#    starship init fish | source
+#end
 
 # Abreviaciones útiles para gestionar Fedora 45 cómodamente
 abbr -a actualizar-flatpak 'flatpak update -y'
