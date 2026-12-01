@@ -1,7 +1,7 @@
 [bar.default]
 background_opacity = 0.84999998100101948
 capsule = true
-center = [ "media", "monitor" ]
+center = [ "media", "monitor", "bar" ]
 concave_edge_corners = false
 end = [
     "tray",
@@ -25,7 +25,22 @@ enabled = true
 
 [desktop_widgets]
 schema_version = 2
-widget_order = [ "desktop-widget-0000000000000002" ]
+widget_order = [
+    "desktop-widget-0000000000000002",
+    "desktop-widget-0000000000000006",
+    "desktop-widget-0000000000000007",
+    "desktop-widget-0000000000000008",
+    "desktop-widget-0000000000000009",
+    "desktop-widget-000000000000000a",
+    "desktop-widget-000000000000000b",
+    "desktop-widget-0000000000000010",
+    "desktop-widget-0000000000000012",
+    "desktop-widget-0000000000000013",
+    "desktop-widget-0000000000000014",
+    "desktop-widget-0000000000000016",
+    "desktop-widget-0000000000000017",
+    "desktop-widget-000000000000001b"
+]
 
     [desktop_widgets.grid]
     cell_size = 16
@@ -42,6 +57,183 @@ widget_order = [ "desktop-widget-0000000000000002" ]
     placement_width = 1920.0
     rotation = 0.0
     type = "inhumano/audio-molon:audio-molon-desktop"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000006]
+    box_height = 181.47265625
+    box_width = 192.29296875
+    cx = 1111.845703125
+    cy = 404.505859375
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/xbox-tester:xbox-tester-widget"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000007]
+    box_height = 124.7890625
+    box_width = 250.30859375
+    cx = 573.744140625
+    cy = 377.91796875
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/xbox-tester:xbox-tester-widget"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000008]
+    box_height = 126.03125
+    box_width = 395.5625
+    cx = 697.79296875
+    cy = 593.51953125
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/xbox-tester:xbox-tester-widget"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000009]
+    box_height = 191.6875
+    box_width = 328.9296875
+    cx = 805.53515625
+    cy = 454.15625
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/xbox-tester:xbox-tester"
+
+    [desktop_widgets.widget.desktop-widget-000000000000000a]
+    box_height = 64.08203125
+    box_width = 446.3203125
+    cx = 808.25
+    cy = 712.119140625
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/xbox-tester:xbox-tester"
+
+    [desktop_widgets.widget.desktop-widget-000000000000000b]
+    box_height = 663.75
+    box_width = 688.7734375
+    cx = 1263.12109375
+    cy = 502.02734375
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/xbox-tester:card"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000010]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 781.7734375
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/cool-audio-visualizer:audio-molon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000010.settings]
+        background = false
+        bar_gap = 5
+        bar_height = 600
+        bar_width = 30
+        sensitivity = 125
+
+    [desktop_widgets.widget.desktop-widget-0000000000000012]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 890.29296875
+    cy = 301.65234375
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "styrish/modernclock:clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000012.settings]
+        background = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000013]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 540.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "styrish/modernclock:clock"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000014]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 540.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "styrish/modernclock:clock"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000016]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 137.15234375
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/modern-clock:card"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000016.settings]
+        background = false
+        background_opacity = 0.17999999999999999
+        background_padding = 0
+        background_radius = 0
+        english_language = false
+        show_date = true
+        show_time = false
+        spanish_language = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000017]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 782.7265625
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/cool-audio-visualizer:audio-molon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000017.settings]
+        background = false
+        bar_gap = 10
+        bar_height = 600
+        bar_width = 25
+        sensitivity = 125
+
+    [desktop_widgets.widget.desktop-widget-000000000000001b]
+    box_height = 295.59765625
+    box_width = 302.59375
+    cx = 1758.95703125
+    cy = 390.662109375
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "rupeji/cool-controller-visualizer:card"
+
+        [desktop_widgets.widget.desktop-widget-000000000000001b.settings]
+        background = false
+        controller_model = "auto"
+        notify_on_connect = false
+        show_body_fill = true
+        show_details = false
 
 [dock]
 concave_edge_corners = false
@@ -137,9 +329,33 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-2" ]
 [plugin_settings."nomadcxx/gslapper"]
 video_directory = "/home/inhumano/Pictures/Wallpapers"
 
+[plugin_settings."rupeji/audio-molon"]
+bar_height = 375.0
+bar_width = 16.0
+bars = 256.0
+canvas_height = 676.0
+height = 527.0
+max_height = 283.0
+widget_width = 1920.0
+
+[plugin_settings."rupeji/cool-audio-visualizer"]
+bar_height = 375.0
+bar_width = 16.0
+canvas_height = 676.0
+
+[plugin_settings."styrish/modernclock"]
+time_letter_spacing = 0
+
 [plugins]
 auto_update = "all"
-enabled = [ "nomadcxx/gamer-mode", "nomadcxx/gslapper" ]
+enabled = [
+    "nomadcxx/gamer-mode",
+    "nomadcxx/gslapper",
+    "rupeji/cool-audio-visualizer",
+    "rupeji/cool-audio-player",
+    "rupeji/modern-clock",
+    "rupeji/cool-controller-visualizer"
+]
 
     [[plugins.source]]
     kind = "git"
@@ -150,6 +366,11 @@ enabled = [ "nomadcxx/gamer-mode", "nomadcxx/gslapper" ]
     kind = "git"
     location = "https://github.com/noctalia-dev/community-plugins"
     name = "community"
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/Rupeji/widget"
+    name = "Rupeji"
 
 [shell]
 date_format = "%A, %d de %B"
@@ -186,6 +407,9 @@ directory = "/home/inhumano/Imágenes/Wallpapers"
 
     [wallpaper.monitors.DP-2]
     path = "/home/inhumano/Imágenes/Wallpapers/0005.jpg"
+
+[widget.bar]
+type = "noctalia/wallpaper_depth:bar"
 
 [widget.monitor]
 type = "nomadcxx/gamer-mode:monitor"
