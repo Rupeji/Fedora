@@ -31,12 +31,10 @@ jobs:
           echo "📥 Iniciando descargas dinámicas automáticas de todos los recursos..."
           
           # 2. DEFINIR LAS URLS CON ESPACIOS PARA BLINDARLAS CONTRA RECORTES DEL CHAT
-          URL_STARSHIP_ESPACIOS="https://api .github .com /repos /starship /starship /releases /latest"
           URL_GSLAPPER_ESPACIOS="https://api .github .com /repos /Nomadcxx /gSlapper /releases /latest"
           URL_TELA_ESPACIOS="https://github .com /vinceliuice /Tela-icon-theme .git"
           
           # Limpiamos los espacios internamente en Bash de manera segura
-          API_STARSHIP=$(echo "$URL_STARSHIP_ESPACIOS" | tr -d ' ')
           API_GSLAPPER=$(echo "$URL_GSLAPPER_ESPACIOS" | tr -d ' ')
           URL_TELA=$(echo "$URL_TELA_ESPACIOS" | tr -d ' ')
           
